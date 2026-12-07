@@ -1,0 +1,11 @@
+campaign,spend,revenue,impressions,clicks,conversions,leads
+Search - Brand,350,2100,24000,1800,70,95
+Search - Brand,400,2400,27000,2100,80,110
+Search - Non-brand,900,2700,75000,3000,90,160
+Search - Non-brand,1000,2900,82000,3200,95,175
+Social - Prospecting,700,1400,160000,2400,40,130
+Social - Prospecting,850,1700,185000,2700,50,145
+Social - Retargeting,300,1800,45000,900,60,80
+Social - Retargeting,400,2000,52000,1100,65,90
+LinkedIn - Lead Gen,600,0,35000,420,0,35
+LinkedIn - Lead Gen,650,0,38000,460,0,40
